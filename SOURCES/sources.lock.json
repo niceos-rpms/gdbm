@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "gdbm-1.26.tar.gz",
+      "gost12": "4cd5bf8af0ee75fb3fc445ba17a5c4622152e42138ce7864ef912a6ed77b62f4",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "gdbm-1.26.tar.gz",
+      "remote_url": "http://ftp.gnu.org/gnu/gdbm/gdbm-1.26.tar.gz",
+      "sha256": "6a24504a14de4a744103dcb936be976df6fbe88ccff26065e54c1c47946f4a5e",
+      "size": 1226591,
+      "token": "http://ftp.gnu.org/gnu/gdbm/gdbm-1.26.tar.gz",
+      "wanted": "gdbm-1.26.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "gdbm",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.26-1",
+    "name": "gdbm",
+    "release": "1",
+    "version": "1.26"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "gdbm.spec",
+    "gost12": "7c78271b08729856fc0f34a6178fa3abf13b3d42549e9e0f5d525518e9cdec3c",
+    "preprocessed_sha256": "df6cc5b98b81e4e87bba367103dc072295cff8e7f887896c13a2bb3b6a65f553",
+    "sha256": "fa25ae5f8453ed5cbcbc1a9dc721978efb1f4b77d188f52386add20abd9ce967"
+  }
+}

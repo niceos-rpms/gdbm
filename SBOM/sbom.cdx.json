@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://www.gnu.org/software/gdbm"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-3.0-or-later"
+          }
+        }
+      ],
+      "name": "gdbm",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "gdbm"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.26-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "fa25ae5f8453ed5cbcbc1a9dc721978efb1f4b77d188f52386add20abd9ce967"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "921d9bf6b5fda9e714b8f39159b76ad2712ef2996bba633e6e332e69d3c2f236"
+        }
+      ],
+      "purl": "pkg:rpm/gdbm@1.26-1",
+      "type": "library",
+      "version": "1.26-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "6a24504a14de4a744103dcb936be976df6fbe88ccff26065e54c1c47946f4a5e"
+        }
+      ],
+      "name": "gdbm-1.26.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "http://ftp.gnu.org/gnu/gdbm/gdbm-1.26.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "gdbm-1.26.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://www.gnu.org/software/gdbm"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-3.0-or-later"
+          }
+        }
+      ],
+      "name": "gdbm",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "gdbm"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.26-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "fa25ae5f8453ed5cbcbc1a9dc721978efb1f4b77d188f52386add20abd9ce967"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "921d9bf6b5fda9e714b8f39159b76ad2712ef2996bba633e6e332e69d3c2f236"
+        }
+      ],
+      "purl": "pkg:rpm/gdbm@1.26-1",
+      "type": "library",
+      "version": "1.26-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

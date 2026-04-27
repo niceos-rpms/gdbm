@@ -1,0 +1,95 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:gdbm:gdbm:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "Requires": [
+      "gdbm = 1.26-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/gdbm@1.26-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "921d9bf6b5fda9e714b8f39159b76ad2712ef2996bba633e6e332e69d3c2f236",
+  "metadata_format": 2,
+  "package_dir": "gdbm",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/gdbm.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "gdbm-1.26.tar.gz",
+        "gost12": "4cd5bf8af0ee75fb3fc445ba17a5c4622152e42138ce7864ef912a6ed77b62f4",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "gdbm-1.26.tar.gz",
+        "remote_url": "http://ftp.gnu.org/gnu/gdbm/gdbm-1.26.tar.gz",
+        "sha256": "6a24504a14de4a744103dcb936be976df6fbe88ccff26065e54c1c47946f4a5e",
+        "size": 1226591,
+        "token": "http://ftp.gnu.org/gnu/gdbm/gdbm-1.26.tar.gz",
+        "wanted": "gdbm-1.26.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.26-1",
+    "gost12": "7c78271b08729856fc0f34a6178fa3abf13b3d42549e9e0f5d525518e9cdec3c",
+    "license": "GPL-3.0-or-later",
+    "name_tag": "gdbm",
+    "preprocessed_sha256": "df6cc5b98b81e4e87bba367103dc072295cff8e7f887896c13a2bb3b6a65f553",
+    "release": "1",
+    "sha256": "fa25ae5f8453ed5cbcbc1a9dc721978efb1f4b77d188f52386add20abd9ce967",
+    "summary": "GNU dbm database library",
+    "url": "http://www.gnu.org/software/gdbm",
+    "version": "1.26"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "ftp.gnu.org",
+      "www.gnu.org"
+    ]
+  }
+}
